@@ -62,7 +62,27 @@ footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border
 .grid .note { margin: 0; }
 .grid h3 { margin-top: 0; }
 
+/* نحت فت ضد الطرق الثانية */
+.hl { color: var(--accent); }
+.vs { margin-top: 40px; display: grid; gap: 10px; }
+.vs h2 { margin: 0; font-size: 26px; text-wrap: balance; }
+.vs-sub { margin: 0; color: var(--muted); max-width: 60ch; }
+.vs-table { display: grid; gap: 0; background: var(--card); border: 1px solid var(--border); border-radius: 24px; overflow: hidden; margin-top: 8px; }
+.vs-row { display: grid; grid-template-columns: 1fr 1.3fr 1.3fr; gap: 12px; padding: 14px 16px; border-top: 1px solid var(--border); align-items: start; font-size: 15px; }
+.vs-row:first-child { border-top: 0; }
+.vs-row > span { min-width: 0; color: var(--muted); }
+.vs-row > span[role="rowheader"] { color: var(--text); font-weight: 600; }
+.vs-row > span.us { color: var(--text); }
+.vs-row > span.us::before { content: "✓ "; color: var(--accent); font-weight: 700; }
+.vs-head { background: var(--raised); }
+.vs-head > span { font-weight: 700; color: var(--muted); }
+.vs-head > span.us { color: var(--accent); }
+.vs-head > span.us::before { content: none; }
+
 @media (max-width: 480px) {
+  .vs-row { grid-template-columns: 1fr 1fr; }
+  .vs-row > span[role="rowheader"] { grid-column: 1 / -1; }
+  .vs-head > span:first-child { display: none; }
   h1 { font-size: 26px; }
   .hero h1 { font-size: 32px; }
 }
