@@ -28,8 +28,7 @@ header.top {
 .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 700; font-size: 20px; }
 .brand:hover { text-decoration: none; }
 .mark {
-  width: 36px; height: 36px; border-radius: 11px; background: var(--accent); color: var(--on-accent);
-  display: grid; place-items: center; font-weight: 700; font-size: 18px;
+  width: 36px; height: 36px; border-radius: 9px; display: block; flex: none;
 }
 .lang {
   font-size: 14px; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 4px 14px;
